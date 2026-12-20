@@ -14,7 +14,8 @@ initial architecture through production.
 
 ## Areas of Focus
 
-AI Agents · Distributed Systems · Cybersecurity  
+AI Agents · Distributed Systems · AI Safety  
+Cybersecurity · Cryptography · Privacy Engineering  
 Cloud Infrastructure · OSINT · Product Engineering
 
 ## Connect
