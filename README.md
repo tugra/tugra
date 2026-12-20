@@ -1,16 +1,22 @@
-## Hi there 👋
+# Tuğra Tengilimoğlu 🐇
 
-<!--
-**tugra/tugra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Systems Architect · Full-Stack Product Engineer · Independent Researcher**
 
-Here are some ideas to get you started:
+I work across artificial intelligence, software engineering, and open-source
+intelligence (OSINT). I design, build, secure, and operate systems from
+initial architecture through production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [cony](https://cony.app) · An AI-powered social matching platform.
+- [sibermuhabir](https://sibermuhabir.net) · Independent digital journalism and OSINT systems.
+- [otpphone](https://github.com/tugra/otpphone) · Cryptography and secure communications research.
+
+## Areas of Focus
+
+AI Agents · Distributed Systems · Cybersecurity  
+Cloud Infrastructure · OSINT · Product Engineering
+
+## Connect
+
+[Website](https://tugrateng.com) · [X](https://x.com/tugrateng) · [LinkedIn](https://linkedin.com/in/tugra)
